@@ -183,11 +183,15 @@ a{color:inherit}.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
 .about{display:grid;grid-template-columns:1fr 1.3fr;gap:48px;align-items:start;padding-bottom:80px}
 .about-logo{aspect-ratio:4/5;border-radius:var(--r);border:1px solid var(--line);display:grid;place-items:center;position:relative;overflow:hidden;background:radial-gradient(circle at 60% 35%,rgba(61,153,147,.4),#0B0B0B 72%)}.about-logo svg{width:62%;height:auto;fill:var(--tx);position:relative}.about-logo .st{position:absolute;width:70%;right:-18%;bottom:-12%;color:var(--tq);opacity:.12}
 
+.jp-h span[lang=ja]{color:var(--tq)}
+#v-ueber-mich .pagehead{position:relative}#v-ueber-mich .pagehead::after{content:"こんにちは";position:absolute;right:0;top:40px;writing-mode:vertical-rl;white-space:nowrap;font-size:clamp(40px,7vw,96px);font-weight:700;color:var(--tx);opacity:.05;pointer-events:none;letter-spacing:.1em}
+.yoro{margin-top:32px;padding:22px 24px;border-left:3px solid var(--or);background:var(--bg2);border-radius:0 14px 14px 0}.yoro>span{display:block;font-size:22px;font-weight:700;color:var(--tq);margin-bottom:8px}.yoro p{color:#d6d6d3;font-size:15px;line-height:1.65}.yoro em{font-style:normal;font-weight:600;color:var(--tx)}
+@media (max-width:760px){#v-ueber-mich .pagehead::after{display:none}}
 .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.skills span{font-family:"Plus Jakarta Sans",sans-serif;padding:8px 14px;border-radius:999px;background:#151515;border:1px solid var(--line);font-size:14px}
 @media (max-width:760px){.about{grid-template-columns:1fr}}
 </style>
 <section class="view" id="v-ueber-mich">
-  <div class="wrap pagehead"><span class="eyebrow">Über mich</span><h1>Schön, dass du hier bist.</h1><p>Ich bin Nick. Hier erzähle ich, wie ich zur Gestaltung gekommen bin und warum ich heute im <span class="nw">E-Commerce</span> arbeiten möchte.</p></div>
+  <div class="wrap pagehead"><span class="eyebrow">Über mich · <span lang="ja">自己紹介</span></span><h1 class="jp-h"><span lang="ja">こんにちは。</span><br>Konnichiwa!</h1><p>„Konnichiwa“ ist Japanisch und bedeutet so viel wie „Hallo“ oder „Guten Tag“. Schön, dass du hier bist. Ich bin Nick, und hier erzähle ich, wie ich zur Gestaltung gekommen bin und warum ich heute im <span class="nw">E-Commerce</span> arbeiten möchte.</p></div>
   <div class="wrap about">
     <div class="about-logo" role="img" aria-label="NIKKU Logo"><svg style="aspect-ratio:2502/531"><use href="#logo"/></svg><svg class="st" viewBox="0 0 74 100"><use href="#star"/></svg></div>
     <div>
@@ -197,6 +201,7 @@ a{color:inherit}.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
       <p>Was ich in den Jahren davor alles ausprobiert habe, zeige ich in meinem <a class="tl" href="#werdegang">Werdegang</a>. Und warum meine Arbeiten unter dem Namen NIKKU laufen, liest du auf der <a class="tl" href="#nikku">Seite zur Marke</a>.</p>
       <p>Gerade suche ich eine Stelle im <span class="nw">E-Commerce</span> oder in der Mediengestaltung, am liebsten dort, wo beides zusammenkommt.</p>
       </div>
+      <div class="yoro"><span lang="ja">よろしくお願いします</span><p><em>Yoroshiku onegaishimasu.</em> Das sagt man in Japan, wenn man jemanden kennenlernt oder eine Zusammenarbeit beginnt. Sinngemäß heißt es „Ich freue mich auf eine gute Zusammenarbeit“.</p></div>
       <div class="skills"><span>WordPress</span><span>WooCommerce</span><span>PrestaShop</span><span>Affinity</span><span>Adobe Photoshop</span><span>Canva</span><span>CSV-Produktimport</span><span>Produktfotografie</span><span>After Effects</span><span>MS Office</span></div>
     </div>
   </div>
@@ -378,9 +383,9 @@ const projects=[
    chapters:[
     ["Fotografie","2022 war ich mit meiner Sony SLT-A58 viel im Wald unterwegs. Mich haben die kleinen Dinge interessiert: Moos auf einem Baumstamm, ein Pilz, ein einzelnes grünes Blatt zwischen dem alten Laub.|Dabei habe ich gelernt, mit Licht, Schärfentiefe und Bildausschnitt zu arbeiten. Genau das brauche ich heute auch bei Produktbildern.",[["img/wg-fotografie.webp","Naturfotografie, aufgenommen mit der Sony SLT-A58 (2022)"]],"Eigene Arbeit"],
     ["Illustration","Drei Tiere, reduziert auf einfache Formen: eine Eidechse, eine Schildkröte und eine Schlange. Weiche Schatten und eine leichte Körnung geben den flachen Flächen Tiefe, die Farbpalette bleibt bewusst bei Grüntönen.",[["img/wg-illustrationen.webp","Illustrationsreihe mit drei Tieren"]],"Eigene Arbeit"],
-    ["NextLife: vom Schriftzug zum Logo","Für NextLife, eine Community mit Discord- und Gaming-Server, habe ich das Logo als bezahlten Auftrag gestaltet. Hier zeigt sich am besten, wie ich arbeite: Ausgangspunkt war die Abkürzung NEX in Arial. Dann habe ich die Buchstaben ineinandergeschoben und den Mittelstrich des E entfernt.|Bei NEX musste ich sofort an „next“ denken, also an einen Schritt nach vorn. Deshalb wird ein Strich des X zum Pfeil im E. Zum Schluss kamen Kontur, Verlauf und Schatten dazu. Für das Profilbild auf Discord habe ich das Logo noch um Palmen und den Schriftzug „Life“ ergänzt.",[["img/wg-nex-prozess.webp","Entwicklung des Logos in fünf Schritten"],["img/wg-nex-logo.webp","Fertiges Logo als Discord-Profilbild für NextLife"]],"Auftragsarbeit"],
+    ["NextLife: vom Schriftzug zum Logo","Für NextLife, einen Gaming-Server, habe ich das Logo als bezahlten Auftrag gestaltet. Hier zeigt sich am besten, wie ich arbeite: Ausgangspunkt war die Abkürzung NEX in Arial. Dann habe ich die Buchstaben ineinandergeschoben und den Mittelstrich des E entfernt.|Bei NEX musste ich sofort an „next“ denken, also an einen Schritt nach vorn. Deshalb wird ein Strich des X zum Pfeil im E. Zum Schluss kamen Kontur, Verlauf und Schatten dazu. In der fertigen Version für NextLife ergänzen Palmen und der Schriftzug „Life“ das Logo.",[["img/wg-nex-prozess.webp","Entwicklung des Logos in fünf Schritten"],["img/wg-nex-logo.webp","Fertiges Logo für den Gaming-Server NextLife"]],"Auftragsarbeit"],
     ["RUSH: Logo nach Briefing","Um Logodesign wie im echten Kundenalltag zu üben, habe ich mir mit einem Briefing-Generator fiktive Aufträge erstellen lassen. Bei RUSH ging es um eine Reise-Airline für Menschen, die allein leben. Gewünscht war eine Kombinationsmarke in Gelb, die auch auf Uniformen gestickt werden kann.|Deshalb besteht das Bildzeichen nur aus wenigen kräftigen Flächen: ein Pfeil, der gleichzeitig wie ein startendes Flugzeug wirkt. Feine Details hätten auf Stoff nicht funktioniert. Das Konstruktionsraster zeigt, wie die Form aufgebaut ist.",[["img/wg-rush.webp","Briefing, Konstruktionsraster und Anwendung des RUSH-Logos"]],"Übungsprojekt"],
-    ["VOT?: Smoothie-Marke","Ebenfalls nach einem fiktiven Briefing entstanden: eine Smoothie-Marke mit einem Augenzwinkern. Aus dem englischen „what“ wird „vot“, das O trägt zwei Blätter wie eine Frucht, und das Fragezeichen gehört fest zum Namen.|Auf den Flaschen steht „Vot is this?“, jede Sorte bekommt ihre eigene Farbe und kleine gezeichnete Symbole.",[["img/wg-vot-logo.webp","Logo der Smoothie-Marke VOT?"],["img/wg-vot-flaschen.webp","Flaschendesign für die Sorten Erdbeere und Banane"]],"Übungsprojekt"]],
+    ["VOT?: Smoothie-Marke","Ebenfalls nach einem fiktiven Briefing entstanden: eine Smoothie-Marke mit einem Augenzwinkern. Inspiriert hat mich dabei die Marke yFood. Aus dem englischen „what“ wird „vot“, das O trägt zwei Blätter wie eine Frucht, und das Fragezeichen gehört fest zum Namen.|Auf den Flaschen steht „Vot is this?“, jede Sorte bekommt ihre eigene Farbe und kleine gezeichnete Symbole.",[["img/wg-vot-logo.webp","Logo der Smoothie-Marke VOT?"],["img/wg-vot-flaschen.webp","Flaschendesign für die Sorten Erdbeere und Banane"]],"Übungsprojekt"]],
    gal:[]},
   {id:"nikku",t:"NIKKU",k:"Persönliche Marke",logo:1,
    d:"Mein Name auf Japanisch. Zwischen den beiden gespiegelten K entsteht ein Stern, ohne dass er eingezeichnet ist.",
@@ -400,7 +405,7 @@ document.querySelector("[data-feat]").innerHTML=projects.filter(p=>p.f).map(card
 document.querySelector("[data-all]").innerHTML=projects.map(card).join("");
 const paras=t=>t.split("|").map(x=>`<p>${x}</p>`).join("");
 const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
-const SEL=".eyebrow,.view h1,.pagehead p,.lead,.ctas,.sec h2,.card,.svc article,.cta,.prose p,.facts,.story h2,.vals>div,.gal figure,.box,.about-logo,.skills,.chap-n,.pd-back";
+const SEL=".yoro,.eyebrow,.view h1,.pagehead p,.lead,.ctas,.sec h2,.card,.svc article,.cta,.prose p,.facts,.story h2,.vals>div,.gal figure,.box,.about-logo,.skills,.chap-n,.pd-back";
 const io="IntersectionObserver" in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{rootMargin:"0px 0px -6% 0px",threshold:0}):null;
 function arm(root){
   if(RM||!io)return;

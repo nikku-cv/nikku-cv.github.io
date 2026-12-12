@@ -384,6 +384,20 @@ h1,h2,h3{hyphens:manual}
 @media (prefers-reduced-motion:reduce){.rv,.fx img{opacity:1!important;transform:none!important}.view.on{animation:none}}
 </style>
 
+<style>
+/* NIKKU-Projekt: Layout */
+.nk-film{margin:0 0 72px}.nk-film .fx{overflow:hidden;border-radius:18px;border:1px solid var(--line)}.nk-film video{width:100%;display:block;background:#000}.nk-film figcaption{font-family:"Plus Jakarta Sans",sans-serif;color:var(--mut);font-size:14px;margin-top:10px;text-align:center}
+.nk-row{display:grid;gap:48px;margin-bottom:72px}
+.nk-a{grid-template-columns:1fr 1fr;align-items:center}.nk-a .story{padding:0}
+.nk-vis{border-radius:18px;border:1px solid var(--line);background:radial-gradient(circle at 54% 50%,rgba(48,191,191,.22),#0B0B0B 62%);aspect-ratio:4/3;display:grid;place-items:center;padding:12%}.nk-vis img{width:100%;height:auto;display:block}
+.nk-b{grid-template-columns:1fr 1fr;gap:24px}
+.nk-card{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:32px;position:relative;overflow:hidden}.nk-card .prose{max-width:none}
+.nk-kj{position:absolute;right:24px;bottom:-10px;font-size:180px;line-height:1;color:var(--tq);opacity:.1;pointer-events:none}.nk-card h2,.nk-card .prose{position:relative}
+.nk-sw{margin:24px 0 0}.nk-sw .sw div{aspect-ratio:1.2;font-size:12px}.nk-sw figcaption{font-family:"Plus Jakarta Sans",sans-serif;color:var(--mut);font-size:14px;margin-top:10px}
+.nk-vals{max-width:none;padding-bottom:90px}
+@media (max-width:860px){.nk-a,.nk-b{grid-template-columns:1fr;gap:24px}.nk-row{margin-bottom:48px}.nk-card{padding:24px}.nk-film{margin-bottom:48px}}
+</style>
+
 <script>
 const projects=[
   {id:"wohnsinn",t:"WohnSinn",k:"Onlineshop · Abschlussprojekt Ausbildung",f:1,cover:"img/wohnsinn-mockup.webp",
@@ -430,7 +444,7 @@ const projects=[
    tags:["Logo","Corporate Design","Animation"],gal:[]}
 ];
 
-const DIM={"newage-shirt.webp": [1600, 900], "namiya-shop.webp": [1600, 1126], "wohnsinn-mockup.webp": [1600, 1200], "wohnsinn-praesentation.webp": [1192, 8000], "wg-nex-logo.webp": [1600, 836], "wg-vot-flaschen.webp": [1600, 900], "namiya-social.webp": [1600, 1200], "wg-vot-logo.webp": [1600, 900], "newage-logo.webp": [1600, 900], "namiya-logo.webp": [1600, 900], "wg-fotografie.webp": [1600, 900], "wg-nex-prozess.webp": [1600, 900], "newage-voting.webp": [1600, 900], "wg-rush.webp": [1600, 900], "namiya-logo-muster.webp": [1600, 900], "wg-illustrationen.webp": [1600, 594], "wohnsinn-logo.webp": [1600, 900]};
+const DIM={"nikku-stern.webp": [2000, 424], "newage-shirt.webp": [1600, 900], "namiya-shop.webp": [1600, 1126], "wohnsinn-mockup.webp": [1600, 1200], "wohnsinn-praesentation.webp": [1192, 8000], "wg-nex-logo.webp": [1600, 836], "wg-vot-flaschen.webp": [1600, 900], "namiya-social.webp": [1600, 1200], "wg-vot-logo.webp": [1600, 900], "newage-logo.webp": [1600, 900], "namiya-logo.webp": [1600, 900], "wg-fotografie.webp": [1600, 900], "wg-nex-prozess.webp": [1600, 900], "newage-voting.webp": [1600, 900], "wg-rush.webp": [1600, 900], "namiya-logo-muster.webp": [1600, 900], "wg-illustrationen.webp": [1600, 594], "wohnsinn-logo.webp": [1600, 900]};
 const wh=src=>{const d=DIM[src.split("/").pop()];return d?` width="${d[0]}" height="${d[1]}"`:""};
 const star='<svg viewBox="0 0 74 100"><use href="#star"/></svg>';
 const logoBox=c=>`<div class="${c}"><svg style="aspect-ratio:2502/531"><use href="#logo"/></svg></div>`;
@@ -439,17 +453,26 @@ document.querySelector("[data-feat]").innerHTML=projects.filter(p=>p.f).map(card
 document.querySelector("[data-all]").innerHTML=projects.map(card).join("");
 const paras=t=>t.split("|").map(x=>`<p>${x}</p>`).join("");
 const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
-const SEL=".yoro,.eyebrow,.view h1,.pagehead p,.lead,.ctas,.sec h2,.card,.svc article,.cta,.prose p,.facts,.story h2,.vals>div,.gal figure,.box,.about-logo,.skills,.chap-n,.pd-back";
+const SEL=".nk-vis,.nk-card,.nk-film,.yoro,.eyebrow,.view h1,.pagehead p,.lead,.ctas,.sec h2,.card,.svc article,.cta,.prose p,.facts,.story h2,.vals>div,.gal figure,.box,.about-logo,.skills,.chap-n,.pd-back";
 const io="IntersectionObserver" in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{rootMargin:"0px 0px -6% 0px",threshold:0}):null;
 function arm(root){
   if(RM||!io)return;
   root.querySelectorAll(SEL).forEach(el=>{if(el.classList.contains("rv"))return;const sib=[...el.parentElement.children].indexOf(el);el.classList.add("rv");el.style.transitionDelay=Math.min(sib,5)*70+"ms";io.observe(el)});
   root.querySelectorAll(".fx").forEach(f=>io.observe(f));
 }
+function nikkuLayout(p){
+  const st=p.story, sw=`<div class="sw"><div style="background:#30BFBF;color:#06201F">#30BFBF</div><div style="background:#3D9993">#3D9993</div><div style="background:#EE9F1E;color:#3a2400">#EE9F1E</div><div style="background:#000;border:1px solid #333">#000000</div></div>`;
+  const blk=([h,t])=>`<h2>${h}</h2><div class="prose">${paras(t)}</div>`;
+  return `<section class="nk-row nk-a"><div class="story">${blk(st[0])}</div><div class="nk-vis" role="img" aria-label="NIKKU-Logo mit hervorgehobenem Stern zwischen den beiden K"><img src="img/nikku-stern.webp" alt=""${wh("img/nikku-stern.webp")} loading="lazy" decoding="async"></div></section>
+  <section class="nk-row nk-b"><div class="story nk-card"><span class="nk-kj" lang="ja">星</span>${blk(st[1])}</div><div class="story nk-card">${blk(st[2])}<figure class="nk-sw">${sw}<figcaption>Farbpalette</figcaption></figure></div></section>
+  <figure class="nk-film"><div class="fx"><video class="anim" src="img/nikku-logo-animation.mp4" autoplay muted loop playsinline aria-label="Logo-Animation NIKKU in Türkis, Schwarz und Weiß"></video></div><figcaption>Logo-Animation mit den Farbvarianten</figcaption></figure>
+  <div class="story nk-vals"><h2>Wofür die Marke steht</h2><div class="vals">${p.values.map(([k,h,t])=>`<div><span class="kj">${k}</span><h3>${h}</h3><p>${t}</p></div>`).join("")}</div></div>`;
+}
 function detail(p){
   const g=p.logo?`<figure><video class="anim" src="img/nikku-logo-animation.mp4" autoplay muted loop playsinline aria-label="Logo-Animation NIKKU in Türkis, Schwarz und Weiß"></video><figcaption>Logo-Animation mit den Farbvarianten</figcaption></figure><figure><div class="sw"><div style="background:#30BFBF;color:#06201F">#30BFBF</div><div style="background:#3D9993">#3D9993</div><div style="background:#EE9F1E;color:#3a2400">#EE9F1E</div><div style="background:#000;border:1px solid #333">#000000</div></div><figcaption>Farbpalette</figcaption></figure>`
    :p.gal.map(([src,cap,cl])=>`<figure><div class="fx${cl?" "+cl:""}"><img src="${src}" alt="${cap}"${wh(src)} loading="lazy" decoding="async"></div><figcaption>${cap}</figcaption></figure>`).join("");
-  document.getElementById("pd").innerHTML=`<a class="pd-back" href="#projekte">← Alle Projekte</a><div class="pd-head"><div><span class="eyebrow">${p.k}</span><h1>${p.t}</h1><div class="prose">${paras(p.long)}</div></div><dl class="facts">${p.facts.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join("")}</dl></div>${(p.story||[]).map(([h,t])=>`<div class="story"><h2>${h}</h2><div class="prose">${paras(t)}</div></div>`).join("")}${p.values?`<div class="story"><h2>Wofür die Marke steht</h2><div class="vals">${p.values.map(([k,h,t])=>`<div><span class="kj">${k}</span><h3>${h}</h3><p>${t}</p></div>`).join("")}</div></div>`:""}${(p.chapters||[]).map(([h,t,im,lb],i)=>`<section class="chap"><div class="chap-n">${String(i+1).padStart(2,"0")}${lb?` · ${lb}`:""}</div><div class="story"><h2>${h}</h2><div class="prose">${paras(t)}</div></div><div class="gal">${im.map(([src,cap])=>`<figure><div class="fx"><img src="${src}" alt="${cap}"${wh(src)} loading="lazy" decoding="async"></div><figcaption>${cap}</figcaption></figure>`).join("")}</div></section>`).join("")}${g?`<div class="gal">${g}</div>`:""}`;
+  if(p.id==="nikku"){document.getElementById("pd").innerHTML=`<a class="pd-back" href="#projekte">← Alle Projekte</a><div class="pd-head"><div><span class="eyebrow">${p.k}</span><h1>${p.t}</h1><div class="prose">${paras(p.long)}</div></div><dl class="facts">${p.facts.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join("")}</dl></div>`+nikkuLayout(p);}else{document.getElementById("pd").innerHTML=`<a class="pd-back" href="#projekte">← Alle Projekte</a><div class="pd-head"><div><span class="eyebrow">${p.k}</span><h1>${p.t}</h1><div class="prose">${paras(p.long)}</div></div><dl class="facts">${p.facts.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join("")}</dl></div>${(p.story||[]).map(([h,t])=>`<div class="story"><h2>${h}</h2><div class="prose">${paras(t)}</div></div>`).join("")}${p.values?`<div class="story"><h2>Wofür die Marke steht</h2><div class="vals">${p.values.map(([k,h,t])=>`<div><span class="kj">${k}</span><h3>${h}</h3><p>${t}</p></div>`).join("")}</div></div>`:""}${(p.chapters||[]).map(([h,t,im,lb],i)=>`<section class="chap"><div class="chap-n">${String(i+1).padStart(2,"0")}${lb?` · ${lb}`:""}</div><div class="story"><h2>${h}</h2><div class="prose">${paras(t)}</div></div><div class="gal">${im.map(([src,cap])=>`<figure><div class="fx"><img src="${src}" alt="${cap}"${wh(src)} loading="lazy" decoding="async"></div><figcaption>${cap}</figcaption></figure>`).join("")}</div></section>`).join("")}${g?`<div class="gal">${g}</div>`:""}`;
+  }
   arm(document.getElementById("pd"));
 }
 

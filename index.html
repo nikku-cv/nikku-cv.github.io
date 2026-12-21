@@ -12,7 +12,9 @@
 <meta property="og:url" content="https://nikku-cv.github.io/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://nikku-cv.github.io/">
+<link rel="alternate" hreflang="de" href="https://nikku-cv.github.io/">
+<link rel="alternate" hreflang="en" href="https://nikku-cv.github.io/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://nikku-cv.github.io/">
 <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/sora-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -73,14 +75,15 @@ a{color:inherit}.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
 </style>
 <header class="hd">
   <div class="wrap">
-    <a class="brand" href="#" aria-label="NIKKU Startseite"><svg><use href="#logo"/></svg></a>
-    <button class="burger" aria-label="Menü öffnen" aria-expanded="false" id="burger">☰</button>
+    <a class="brand" href="#" aria-label="NIKKU Startseite" data-ia="a-home"><svg><use href="#logo"/></svg></a>
+    <button class="burger" aria-label="Menü öffnen" data-ia="a-menu" aria-expanded="false" id="burger">☰</button>
     <nav class="nav" id="nav">
-      <a href="#" data-v="home">Start</a>
-      <a href="#projekte" data-v="projekte">Projekte</a>
-      <a href="#ueber-mich" data-v="ueber-mich">Über mich</a>
-      <a href="#kontakt" data-v="kontakt">Kontakt</a>
+      <a href="#" data-v="home" data-i="n-home">Start</a>
+      <a href="#projekte" data-v="projekte" data-i="n-projects">Projekte</a>
+      <a href="#ueber-mich" data-v="ueber-mich" data-i="n-about">Über mich</a>
+      <a href="#kontakt" data-v="kontakt" data-i="n-contact">Kontakt</a>
     </nav>
+    <div class="lang" role="group" aria-label="Sprache / Language"><button type="button" data-lang="de" lang="de" aria-label="Deutsch">DE</button><button type="button" data-lang="en" lang="en" aria-label="English">EN</button></div>
   </div>
 </header>
 
@@ -108,31 +111,31 @@ a{color:inherit}.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
     <div class="star-par" aria-hidden="true"><svg class="bigstar" viewBox="0 0 74 100"><use href="#star"/></svg></div>
     <div class="wrap hero-in">
       <span class="eyebrow"><svg width="10" height="14" style="color:var(--or)"><use href="#star"/></svg> Portfolio · Nick Bredis</span>
-      <h1>Onlineshops verstehen.<br><em>Mit Auge für Design.</em></h1>
-      <p class="lead">Ich bin Nick, Kaufmännischer Assistent im <span class="nw">E-Commerce</span> aus der Nähe von Schweinfurt. In der Ausbildung habe ich Onlineshops von der kaufmännischen Seite kennengelernt. Nebenbei gestalte ich seit Jahren Logos, Grafiken und Produktbilder. Hier zeige ich, was dabei entstanden ist.</p>
-      <div class="ctas"><a class="btn pri" href="#projekte">Projekte ansehen</a><a class="btn" href="#kontakt">Kontakt aufnehmen</a></div>
+      <h1 data-i="h-title">Onlineshops verstehen.<br><em>Mit Auge für Design.</em></h1>
+      <p class="lead" data-i="h-lead">Ich bin Nick, Kaufmännischer Assistent im <span class="nw">E-Commerce</span> aus der Nähe von Schweinfurt. In der Ausbildung habe ich Onlineshops von der kaufmännischen Seite kennengelernt. Nebenbei gestalte ich seit Jahren Logos, Grafiken und Produktbilder. Hier zeige ich, was dabei entstanden ist.</p>
+      <div class="ctas" data-i="h-ctas"><a class="btn pri" href="#projekte">Projekte ansehen</a><a class="btn" href="#kontakt">Kontakt aufnehmen</a></div>
     </div>
   </div>
 
   <div class="sec"><div class="wrap">
-    <span class="eyebrow">Ausgewählte Arbeiten</span>
-    <h2>Drei Onlineshops aus meiner Ausbildung.</h2>
+    <span class="eyebrow" data-i="h-work-e">Ausgewählte Arbeiten</span>
+    <h2 data-i="h-work">Drei Onlineshops aus meiner Ausbildung.</h2>
     <div class="pgrid" data-feat></div>
-    <p style="margin-top:28px"><a class="btn" href="#projekte">Alle Projekte →</a></p>
+    <p style="margin-top:28px"><a class="btn" href="#projekte" data-i="h-all">Alle Projekte →</a></p>
   </div></div>
 
   <div class="sec"><div class="wrap">
-    <span class="eyebrow">Was ich mitbringe</span>
-    <h2>Kaufmännisches Wissen und gestalterisches Handwerk.</h2>
+    <span class="eyebrow" data-i="h-svc-e">Was ich mitbringe</span>
+    <h2 data-i="h-svc">Kaufmännisches Wissen und gestalterisches Handwerk.</h2>
     <div class="svc">
-      <article><span class="num">01</span><h3>Onlineshops</h3><p>Shops mit WordPress, WooCommerce und PrestaShop aufgebaut und gepflegt, Produkte angelegt und Seiten gestaltet. Dazu Grundlagen aus der Ausbildung zu Sortiment, Marketing und Bestellabläufen.</p></article>
-      <article><span class="num">02</span><h3>Produktbilder</h3><p>Freistellen, Retusche und einheitliche Hintergründe in Photoshop und Affinity, damit ein Sortiment im Shop stimmig aussieht.</p></article>
-      <article><span class="num">03</span><h3>Grafik &amp; Branding</h3><p>Logos, Social-Media-Grafiken und Markenkonzepte, von der ersten Idee bis zum fertigen Auftritt.</p></article>
+      <article><span class="num">01</span><h3 data-i="s1">Onlineshops</h3><p data-i="s1p">Shops mit WordPress, WooCommerce und PrestaShop aufgebaut und gepflegt, Produkte angelegt und Seiten gestaltet. Dazu Grundlagen aus der Ausbildung zu Sortiment, Marketing und Bestellabläufen.</p></article>
+      <article><span class="num">02</span><h3 data-i="s2">Produktbilder</h3><p data-i="s2p">Freistellen, Retusche und einheitliche Hintergründe in Photoshop und Affinity, damit ein Sortiment im Shop stimmig aussieht.</p></article>
+      <article><span class="num">03</span><h3 data-i="s3">Grafik &amp; Branding</h3><p data-i="s3p">Logos, Social-Media-Grafiken und Markenkonzepte, von der ersten Idee bis zum fertigen Auftritt.</p></article>
     </div>
   </div></div>
 
   <div class="sec"><div class="wrap">
-    <div class="cta"><h2>Du suchst Verstärkung im <span class="nw">E-Commerce</span>?</h2><a class="btn pri" href="#kontakt">Schreib mir</a></div>
+    <div class="cta"><h2 data-i="h-cta">Du suchst Verstärkung im <span class="nw">E-Commerce</span>?</h2><a class="btn pri" href="#kontakt" data-i="h-cta-b">Schreib mir</a></div>
   </div></div>
 </section>
 
@@ -152,12 +155,12 @@ a{color:inherit}.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
 </style>
 <section class="view" id="v-projekte">
   <div class="wrap pagehead">
-    <span class="eyebrow">Projekte</span>
-    <h1>Arbeiten &amp; Konzepte</h1>
-    <p>Drei Shopprojekte aus meiner Ausbildung an der BSZ Würzburg, meine eigene Marke NIKKU und ein Blick auf meinen gestalterischen Werdegang. Weitere Bilder findest du auf Behance.</p>
+    <span class="eyebrow" data-i="p-e">Projekte</span>
+    <h1 data-i="p-h">Arbeiten &amp; Konzepte</h1>
+    <p data-i="p-p">Drei Shopprojekte aus meiner Ausbildung an der BSZ Würzburg, meine eigene Marke NIKKU und ein Blick auf meinen gestalterischen Werdegang. Weitere Bilder findest du auf Behance.</p>
   </div>
   <div class="wrap" style="padding-bottom:80px"><div class="pgrid" data-all></div>
-    <p style="margin-top:32px"><a class="btn" href="https://www.behance.net/nikkuportfolio" target="_blank" rel="noopener">Mehr auf Behance ↗</a></p>
+    <p style="margin-top:32px"><a class="btn" href="https://www.behance.net/nikkuportfolio" target="_blank" rel="noopener" data-i="p-be">Mehr auf Behance ↗</a></p>
   </div>
 </section>
 
@@ -198,18 +201,18 @@ a{color:inherit}.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
 @media (max-width:760px){.about{grid-template-columns:1fr}}
 </style>
 <section class="view" id="v-ueber-mich">
-  <div class="wrap pagehead"><span class="eyebrow">Über mich · <span lang="ja">自己紹介</span></span><h1 class="jp-h"><span lang="ja">こんにちは。</span><br>Konnichiwa!</h1><p>„Konnichiwa“ ist Japanisch und bedeutet so viel wie „Hallo“ oder „Guten Tag“. Schön, dass du hier bist. Ich bin Nick, und hier erzähle ich, wie ich zur Gestaltung gekommen bin und warum ich heute im <span class="nw">E-Commerce</span> arbeiten möchte.</p></div>
+  <div class="wrap pagehead"><span class="eyebrow" data-i="a-e">Über mich · <span lang="ja">自己紹介</span></span><h1 class="jp-h"><span lang="ja">こんにちは。</span><br>Konnichiwa!</h1><p data-i="a-p">„Konnichiwa“ ist Japanisch und bedeutet so viel wie „Hallo“ oder „Guten Tag“. Schön, dass du hier bist. Ich bin Nick, und hier erzähle ich, wie ich zur Gestaltung gekommen bin und warum ich heute im <span class="nw">E-Commerce</span> arbeiten möchte.</p></div>
   <div class="wrap about">
     <div class="about-logo" role="img" aria-label="NIKKU Logo"><svg style="aspect-ratio:2502/531"><use href="#logo"/></svg><svg class="st" viewBox="0 0 74 100"><use href="#star"/></svg></div>
     <div>
-      <div class="prose">
+      <div class="prose" data-i="a-prose">
       <p>Mit 16 habe ich angefangen, mich mit Gestaltung zu beschäftigen, und erst mal ziemlich viel ausprobiert: 3D-Modeling, Fotografie, Videoschnitt, Animation in After Effects, Zeichnen, Bildbearbeitung und Grafikdesign. Vieles davon war einfach Neugier. Hängen geblieben sind vor allem Grafikdesign und Bildbearbeitung.</p>
       <p>In der Ausbildung zum Kaufmännischen Assistenten im <span class="nw">E-Commerce</span> an der BSZ Würzburg, die ich 2026 abgeschlossen habe, kam die andere Seite dazu: wie ein Onlineshop funktioniert, vom Sortiment bis zum Produktimport. Dabei habe ich gemerkt, wie gut beides zusammenpasst. Ein Shop braucht stimmige Bilder, und gute Bilder bringen nur etwas, wenn sie am Ende sauber im Shop landen.</p>
       <p>Was ich in den Jahren davor alles ausprobiert habe, zeige ich in meinem <a class="tl" href="#werdegang">Werdegang</a>. Und warum meine Arbeiten unter dem Namen NIKKU laufen, liest du auf der <a class="tl" href="#nikku">Seite zur Marke</a>.</p>
       <p>Gerade suche ich eine Stelle im <span class="nw">E-Commerce</span> oder in der Mediengestaltung, am liebsten dort, wo beides zusammenkommt.</p>
       </div>
-      <div class="yoro"><span lang="ja">よろしくお願いします</span><p><em>Yoroshiku onegaishimasu.</em> Das sagt man in Japan, wenn man jemanden kennenlernt oder eine Zusammenarbeit beginnt. Sinngemäß heißt es „Ich freue mich auf eine gute Zusammenarbeit“.</p></div>
-      <div class="skills"><span>WordPress</span><span>WooCommerce</span><span>PrestaShop</span><span>Affinity</span><span>Adobe Photoshop</span><span>Canva</span><span>CSV-Produktimport</span><span>Produktfotografie</span><span>After Effects</span><span>MS Office</span></div>
+      <div class="yoro"><span lang="ja">よろしくお願いします</span><p data-i="a-yoro"><em>Yoroshiku onegaishimasu.</em> Das sagt man in Japan, wenn man jemanden kennenlernt oder eine Zusammenarbeit beginnt. Sinngemäß heißt es „Ich freue mich auf eine gute Zusammenarbeit“.</p></div>
+      <div class="skills" data-i="a-skills"><span>WordPress</span><span>WooCommerce</span><span>PrestaShop</span><span>Affinity</span><span>Adobe Photoshop</span><span>Canva</span><span>CSV-Produktimport</span><span>Produktfotografie</span><span>After Effects</span><span>MS Office</span></div>
     </div>
   </div>
 </section>
@@ -226,17 +229,17 @@ a{color:inherit}.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
 @media (max-width:760px){.contact{grid-template-columns:1fr}}
 </style>
 <section class="view" id="v-kontakt">
-  <div class="wrap pagehead"><span class="eyebrow">Kontakt</span><h1>Lass uns sprechen.</h1><p>Für Stellenangebote oder Fragen zu meinen Arbeiten: Schreib mir eine <span class="nw">E-Mail</span>, ich melde mich in der Regel innerhalb von zwei Tagen.</p></div>
+  <div class="wrap pagehead"><span class="eyebrow" data-i="c-e">Kontakt</span><h1 data-i="c-h">Lass uns sprechen.</h1><p data-i="c-p">Für Stellenangebote oder Fragen zu meinen Arbeiten: Schreib mir eine <span class="nw">E-Mail</span>, ich melde mich in der Regel innerhalb von zwei Tagen.</p></div>
   <div class="wrap contact">
     <div class="box">
-      <span class="eyebrow"><span class="nw">E-Mail</span></span>
+      <span class="eyebrow" data-i="c-mail"><span class="nw">E-Mail</span></span>
       <a class="mail" href="mailto:contact.nikku.cv@gmail.com">contact.nikku.cv@gmail.com</a>
-      <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn pri" href="mailto:contact.nikku.cv@gmail.com">E-Mail schreiben</a><button class="btn" id="copy">Adresse kopieren</button></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn pri" href="mailto:contact.nikku.cv@gmail.com" data-i="c-btns-m">E-Mail schreiben</a><button class="btn" id="copy" data-i="c-btns-c">Adresse kopieren</button></div>
       <p class="note" id="copymsg" aria-live="polite"></p>
     </div>
     <div class="box">
       <span class="eyebrow">Social Media</span>
-      <p class="hint">Arbeitsproben auf Behance, beruflich auf LinkedIn und Einblicke auf Instagram.</p>
+      <p class="hint" data-i="c-social">Arbeitsproben auf Behance, beruflich auf LinkedIn und Einblicke auf Instagram.</p>
       <div class="socials">
         <a class="si big" href="https://www.behance.net/nikkuportfolio" target="_blank" rel="noopener" aria-label="Behance" title="Behance"><svg><use href="#i-be"/></svg></a>
         <a class="si big" href="https://www.linkedin.com/in/nick-bredis/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg><use href="#i-li"/></svg></a>
@@ -254,8 +257,8 @@ a{color:inherit}.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
 .warn{border:1px solid rgba(238,159,30,.5);background:rgba(238,159,30,.07);border-radius:12px;padding:16px 18px;color:#f3d7a8;font-size:15px;margin-top:8px}
 </style>
 <section class="view" id="v-impressum">
-  <div class="wrap pagehead"><span class="eyebrow">Rechtliches</span><h1>Impressum</h1></div>
-  <div class="wrap legal prose">
+  <div class="wrap pagehead"><span class="eyebrow" data-i="l-e">Rechtliches</span><h1 data-i="i-h">Impressum</h1></div>
+  <div class="wrap legal prose" data-i="i-body">
 <p>Nick Bredis<br />
 Schillerstra&szlig;e 7<br />
 97469 Gochsheim</p>
@@ -269,8 +272,8 @@ E-Mail: contact.nikku.cv@gmail.com</p>
 </section>
 
 <section class="view" id="v-datenschutz">
-  <div class="wrap pagehead"><span class="eyebrow">Rechtliches</span><h1>Datenschutz&shy;erklärung</h1></div>
-  <div class="wrap legal prose">
+  <div class="wrap pagehead"><span class="eyebrow" data-i="l-e">Rechtliches</span><h1 data-i="d-h">Datenschutz&shy;erklärung</h1></div>
+  <div class="wrap legal prose" data-i="d-body">
 <h2>1. Datenschutz auf einen Blick</h2>
 <h3>Allgemeine Hinweise</h3> <p>Die folgenden Hinweise geben einen einfachen &Uuml;berblick dar&uuml;ber, was mit Ihren personenbezogenen Daten passiert, wenn Sie diese Website besuchen. Personenbezogene Daten sind alle Daten, mit denen Sie pers&ouml;nlich identifiziert werden k&ouml;nnen. Ausf&uuml;hrliche Informationen zum Thema Datenschutz entnehmen Sie unserer unter diesem Text aufgef&uuml;hrten Datenschutzerkl&auml;rung.</p>
 <h3>Datenerfassung auf dieser Website</h3> <h4>Wer ist verantwortlich f&uuml;r die Datenerfassung auf dieser Website?</h4> <p>Die Datenverarbeitung auf dieser Website erfolgt durch den Websitebetreiber. Dessen Kontaktdaten k&ouml;nnen Sie dem Abschnitt &bdquo;Hinweis zur verantwortlichen Stelle&ldquo; in dieser Datenschutzerkl&auml;rung entnehmen.</p> <h4>Wie erfassen wir Ihre Daten?</h4> <p>Ihre Daten werden zum einen dadurch erhoben, dass Sie uns diese mitteilen. Hierbei kann es sich z.&nbsp;B. um Daten handeln, die Sie in ein Kontaktformular eingeben.</p> <p>Andere Daten werden automatisch oder nach Ihrer Einwilligung beim Besuch der Website durch unsere IT-Systeme erfasst. Das sind vor allem technische Daten (z.&nbsp;B. Internetbrowser, Betriebssystem oder Uhrzeit des Seitenaufrufs). Die Erfassung dieser Daten erfolgt automatisch, sobald Sie diese Website betreten.</p> <h4>Wof&uuml;r nutzen wir Ihre Daten?</h4> <p>Ein Teil der Daten wird erhoben, um eine fehlerfreie Bereitstellung der Website zu gew&auml;hrleisten. Andere Daten k&ouml;nnen zur Analyse Ihres Nutzerverhaltens verwendet werden. Sofern &uuml;ber die Website Vertr&auml;ge geschlossen oder angebahnt werden k&ouml;nnen, werden die &uuml;bermittelten Daten auch f&uuml;r Vertragsangebote, Bestellungen oder sonstige Auftragsanfragen verarbeitet.</p> <h4>Welche Rechte haben Sie bez&uuml;glich Ihrer Daten?</h4> <p>Sie haben jederzeit das Recht, unentgeltlich Auskunft &uuml;ber Herkunft, Empf&auml;nger und Zweck Ihrer gespeicherten personenbezogenen Daten zu erhalten. Sie haben au&szlig;erdem ein Recht, die Berichtigung oder L&ouml;schung dieser Daten zu verlangen. Wenn Sie eine Einwilligung zur Datenverarbeitung erteilt haben, k&ouml;nnen Sie diese Einwilligung jederzeit f&uuml;r die Zukunft widerrufen. Au&szlig;erdem haben Sie das Recht, unter bestimmten Umst&auml;nden die Einschr&auml;nkung der Verarbeitung Ihrer personenbezogenen Daten zu verlangen. Des Weiteren steht Ihnen ein Beschwerderecht bei der zust&auml;ndigen Aufsichtsbeh&ouml;rde zu.</p> <p>Hierzu sowie zu weiteren Fragen zum Thema Datenschutz k&ouml;nnen Sie sich jederzeit an uns wenden.</p>
@@ -332,7 +335,7 @@ E-Mail: contact.nikku.cv@gmail.com</p>
         <a class="si sm" href="https://www.linkedin.com/in/nick-bredis/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg><use href="#i-li"/></svg></a>
         <a class="si sm" href="https://www.instagram.com/nikku.cv/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg><use href="#i-ig"/></svg></a>
     </div>
-    <nav class="ft-legal" aria-label="Rechtliches"><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a></nav>
+    <nav class="ft-legal" aria-label="Rechtliches" data-ia="a-legal"><a href="#impressum" data-i="f-imp">Impressum</a><a href="#datenschutz" data-i="f-dat">Datenschutz</a></nav>
   </div>
 </footer>
 <style>
@@ -401,6 +404,13 @@ h1,h2,h3{hyphens:manual}
 @media (max-width:860px){.nk-a,.nk-b{grid-template-columns:1fr;gap:24px}.nk-row{margin-bottom:48px}.nk-card{padding:24px}.nk-film{margin-bottom:48px}}
 </style>
 <style>
+/* Sprachumschalter */
+.lang{display:flex;border:1px solid var(--line-strong);border-radius:var(--r-sm);overflow:hidden}
+.nav{margin-left:auto}.hd .lang{margin-left:16px}
+.lang button{font:600 13px/1 Inter,sans-serif;letter-spacing:.04em;min-width:40px;height:34px;padding:0 10px;border:0;background:transparent;color:var(--mut);cursor:pointer;transition:color .2s,background .2s}
+.lang button:hover{color:var(--tx)}.lang button[aria-pressed=true]{background:var(--tq);color:var(--on)}
+.lang button:focus-visible{outline-offset:-4px}.lang button[aria-pressed=true]:focus-visible{outline-color:var(--on)}
+@media (max-width:760px){.hd .lang{order:1;margin-left:auto;margin-right:10px}.lang button{height:40px;min-width:42px}.burger{order:2}}
 /* NIKKU Design-System */
 body{font-family:Inter,"Zen Kaku Gothic New",system-ui,sans-serif}
 h1,h2,h3,h4,.disp{font-family:var(--display);letter-spacing:-.02em}
@@ -435,8 +445,9 @@ h1{font-weight:700;letter-spacing:-.03em}h2,h3,h4{font-weight:600}
 </style>
 
 
+<script src="en.js"></script>
 <script>
-const projects=[
+const projectsDE=[
   {id:"wohnsinn",t:"WohnSinn",k:"Onlineshop · Abschlussprojekt Ausbildung",f:1,cover:"img/wohnsinn-mockup.webp",
    d:"Mein Abschlussprojekt der Ausbildung: ein kompletter Onlineshop für nachhaltige Möbel mit über 40 Produkten, in rund sechs Monaten allein umgesetzt in PrestaShop.",
    long:"WohnSinn ist mein Abschlussprojekt zum staatlich geprüften Kaufmännischen Assistenten im <span class='nw'>E-Commerce</span>.|Die Aufgabe war, in rund sechs Monaten einen vollständigen Onlineshop allein zu konzipieren und umzusetzen: von der Marke über Produktfotos und rechtssichere Inhalte bis zum fertigen Shop, ohne fertige Vorlagen.",
@@ -481,13 +492,47 @@ const projects=[
    tags:["Logo","Corporate Design","Animation"],gal:[]}
 ];
 
+/* Sprache: ?lang=de oder ?lang=en hat Vorrang, sonst entscheidet die Browsersprache (Englisch → en, alles andere → de).
+   Suchmaschinen melden sich meist mit englischem Browser und bekommen ohne ?lang die deutsche Seite.
+   Texte in en.js. Es wird nichts im Browser gespeichert. */
+const startLang=()=>{
+  const q=new URLSearchParams(location.search).get("lang");
+  if(q==="de"||q==="en")return q;
+  return /^en\b/i.test(navigator.language)&&!/bot|crawl|spider/i.test(navigator.userAgent)?"en":"de";
+};
+const UI_DE={view:"Projekt ansehen →",all:"← Alle Projekte",stands:"Wofür die Marke steht",palette:"Farbpalette",film:"Logo-Animation mit den Farbvarianten",filmAria:"Logo-Animation NIKKU in Türkis, Schwarz und Weiß",starAria:"NIKKU-Logo mit hervorgehobenem Stern zwischen den beiden K",copied:"Adresse kopiert.",copyFail:"Kopieren nicht möglich, bitte manuell markieren."};
+const META_DE={title:document.title,desc:document.querySelector("meta[name=description]").content};
+const TXT_DE={};
+document.querySelectorAll("[data-i]").forEach(e=>TXT_DE[e.dataset.i]=e.innerHTML);
+document.querySelectorAll("[data-ia]").forEach(e=>TXT_DE[e.dataset.ia]=e.getAttribute("aria-label"));
+const projectsEN=projectsDE.map(p=>{
+  const e=EN.PROJECTS[p.id];
+  return {...p,...e,gal:p.gal.map(([src,,cl],i)=>[src,e.caps[i],cl]),
+    chapters:p.chapters&&p.chapters.map(([,,im],i)=>{const [h,t,caps,lb]=e.chapters[i];return [h,t,im.map(([src],j)=>[src,caps[j]]),lb]})};
+});
+let projects=projectsDE,UI=UI_DE;
+
 const DIM={"nikku-stern.webp": [2000, 424], "newage-shirt.webp": [1600, 900], "namiya-shop.webp": [1600, 1126], "wohnsinn-mockup.webp": [1600, 1200], "wohnsinn-praesentation.webp": [1192, 8000], "wg-nex-logo.webp": [1600, 836], "wg-vot-flaschen.webp": [1600, 900], "namiya-social.webp": [1600, 1200], "wg-vot-logo.webp": [1600, 900], "newage-logo.webp": [1600, 900], "namiya-logo.webp": [1600, 900], "wg-fotografie.webp": [1600, 900], "wg-nex-prozess.webp": [1600, 900], "newage-voting.webp": [1600, 900], "wg-rush.webp": [1600, 900], "namiya-logo-muster.webp": [1600, 900], "wg-illustrationen.webp": [1600, 594], "wohnsinn-logo.webp": [1600, 900]};
 const wh=src=>{const d=DIM[src.split("/").pop()];return d?` width="${d[0]}" height="${d[1]}"`:""};
 const star='<svg viewBox="0 0 74 100"><use href="#star"/></svg>';
 const logoBox=c=>`<div class="${c}"><svg style="aspect-ratio:2502/531"><use href="#logo"/></svg></div>`;
-const card=p=>`<a class="card" href="#${p.id}">${p.logo?logoBox("cv lg"):`<img class="cv" src="${p.cover}" alt="${p.t}"${wh(p.cover)} loading="lazy" decoding="async">`}<div class="bd"><span class="kind">${p.k}</span><h3>${p.t}</h3><p>${p.d}</p><div class="tags">${p.tags.map(x=>`<span>${x}</span>`).join("")}</div><span class="more">Projekt ansehen →</span></div></a>`;
-document.querySelector("[data-feat]").innerHTML=projects.filter(p=>p.f).map(card).join("");
-document.querySelector("[data-all]").innerHTML=projects.map(card).join("");
+const card=p=>`<a class="card" href="#${p.id}">${p.logo?logoBox("cv lg"):`<img class="cv" src="${p.cover}" alt="${p.t}"${wh(p.cover)} loading="lazy" decoding="async">`}<div class="bd"><span class="kind">${p.k}</span><h3>${p.t}</h3><p>${p.d}</p><div class="tags">${p.tags.map(x=>`<span>${x}</span>`).join("")}</div><span class="more">${UI.view}</span></div></a>`;
+function setLang(l){
+  const en=l==="en",txt=en?EN.T:TXT_DE,meta=en?EN.meta:META_DE;
+  projects=en?projectsEN:projectsDE;UI=en?EN.UI:UI_DE;
+  document.documentElement.lang=l;
+  document.title=meta.title;document.querySelector("meta[name=description]").content=meta.desc;
+  let c=document.querySelector("link[rel=canonical]");
+  if(!c){c=document.createElement("link");c.rel="canonical";document.head.append(c)}
+  c.href="https://nikku-cv.github.io/"+(en?"?lang=en":"");
+  document.querySelectorAll("[data-i]").forEach(e=>e.innerHTML=txt[e.dataset.i]);
+  document.querySelectorAll("[data-ia]").forEach(e=>e.setAttribute("aria-label",txt[e.dataset.ia]));
+  document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===l));
+  document.querySelector("[data-feat]").innerHTML=projects.filter(p=>p.f).map(card).join("");
+  document.querySelector("[data-all]").innerHTML=projects.map(card).join("");
+  document.getElementById("copymsg").textContent="";
+}
+setLang(startLang());
 const paras=t=>t.split("|").map(x=>`<p>${x}</p>`).join("");
 const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const SEL=".nk-vis,.nk-card,.nk-film,.yoro,.eyebrow,.view h1,.pagehead p,.lead,.ctas,.sec h2,.card,.svc article,.cta,.prose p,.facts,.story h2,.vals>div,.gal figure,.box,.about-logo,.skills,.chap-n,.pd-back";
@@ -500,17 +545,17 @@ function arm(root){
 function nikkuLayout(p){
   const st=p.story, sw=`<div class="sw"><div style="background:#2FBFBC;color:#0C0C0C">#2FBFBC</div><div style="background:#3D9994;color:#0C0C0C">#3D9994</div><div style="background:#EE9F1C;color:#0C0C0C">#EE9F1C</div><div style="background:#0C0C0C;border:1px solid #2C3030">#0C0C0C</div></div>`;
   const blk=([h,t])=>`<h2>${h}</h2><div class="prose">${paras(t)}</div>`;
-  return `<section class="nk-row nk-a"><div class="story">${blk(st[0])}</div><div class="nk-vis" role="img" aria-label="NIKKU-Logo mit hervorgehobenem Stern zwischen den beiden K"><img src="img/nikku-stern.webp" alt=""${wh("img/nikku-stern.webp")} loading="lazy" decoding="async"></div></section>
-  <section class="nk-row nk-b"><div class="story nk-card"><span class="nk-kj" lang="ja">星</span>${blk(st[1])}</div><div class="story nk-card">${blk(st[2])}<figure class="nk-sw">${sw}<figcaption>Farbpalette</figcaption></figure></div></section>
-  <figure class="nk-film"><div class="fx"><video class="anim" src="img/nikku-logo-animation.mp4" autoplay muted loop playsinline aria-label="Logo-Animation NIKKU in Türkis, Schwarz und Weiß"></video></div><figcaption>Logo-Animation mit den Farbvarianten</figcaption></figure>
-  <div class="story nk-vals"><h2>Wofür die Marke steht</h2><div class="vals">${p.values.map(([k,h,t])=>`<div><span class="kj">${k}</span><h3>${h}</h3><p>${t}</p></div>`).join("")}</div></div>`;
+  return `<section class="nk-row nk-a"><div class="story">${blk(st[0])}</div><div class="nk-vis" role="img" aria-label="${UI.starAria}"><img src="img/nikku-stern.webp" alt=""${wh("img/nikku-stern.webp")} loading="lazy" decoding="async"></div></section>
+  <section class="nk-row nk-b"><div class="story nk-card"><span class="nk-kj" lang="ja">星</span>${blk(st[1])}</div><div class="story nk-card">${blk(st[2])}<figure class="nk-sw">${sw}<figcaption>${UI.palette}</figcaption></figure></div></section>
+  <figure class="nk-film"><div class="fx"><video class="anim" src="img/nikku-logo-animation.mp4" autoplay muted loop playsinline aria-label="${UI.filmAria}"></video></div><figcaption>${UI.film}</figcaption></figure>
+  <div class="story nk-vals"><h2>${UI.stands}</h2><div class="vals">${p.values.map(([k,h,t])=>`<div><span class="kj">${k}</span><h3>${h}</h3><p>${t}</p></div>`).join("")}</div></div>`;
 }
-function detail(p){
-  const g=p.logo?`<figure><video class="anim" src="img/nikku-logo-animation.mp4" autoplay muted loop playsinline aria-label="Logo-Animation NIKKU in Türkis, Schwarz und Weiß"></video><figcaption>Logo-Animation mit den Farbvarianten</figcaption></figure><figure><div class="sw"><div style="background:#2FBFBC;color:#0C0C0C">#2FBFBC</div><div style="background:#3D9994;color:#0C0C0C">#3D9994</div><div style="background:#EE9F1C;color:#0C0C0C">#EE9F1C</div><div style="background:#0C0C0C;border:1px solid #2C3030">#0C0C0C</div></div><figcaption>Farbpalette</figcaption></figure>`
+function detail(p,still){
+  const g=p.logo?`<figure><video class="anim" src="img/nikku-logo-animation.mp4" autoplay muted loop playsinline aria-label="${UI.filmAria}"></video><figcaption>${UI.film}</figcaption></figure><figure><div class="sw"><div style="background:#2FBFBC;color:#0C0C0C">#2FBFBC</div><div style="background:#3D9994;color:#0C0C0C">#3D9994</div><div style="background:#EE9F1C;color:#0C0C0C">#EE9F1C</div><div style="background:#0C0C0C;border:1px solid #2C3030">#0C0C0C</div></div><figcaption>${UI.palette}</figcaption></figure>`
    :p.gal.map(([src,cap,cl])=>`<figure><div class="fx${cl?" "+cl:""}"><img src="${src}" alt="${cap}"${wh(src)} loading="lazy" decoding="async"></div><figcaption>${cap}</figcaption></figure>`).join("");
-  if(p.id==="nikku"){document.getElementById("pd").innerHTML=`<a class="pd-back" href="#projekte">← Alle Projekte</a><div class="pd-head"><div><span class="eyebrow">${p.k}</span><h1>${p.t}</h1><div class="prose">${paras(p.long)}</div></div><dl class="facts">${p.facts.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join("")}</dl></div>`+nikkuLayout(p);}else{document.getElementById("pd").innerHTML=`<a class="pd-back" href="#projekte">← Alle Projekte</a><div class="pd-head"><div><span class="eyebrow">${p.k}</span><h1>${p.t}</h1><div class="prose">${paras(p.long)}</div></div><dl class="facts">${p.facts.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join("")}</dl></div>${(p.story||[]).map(([h,t])=>`<div class="story"><h2>${h}</h2><div class="prose">${paras(t)}</div></div>`).join("")}${p.values?`<div class="story"><h2>Wofür die Marke steht</h2><div class="vals">${p.values.map(([k,h,t])=>`<div><span class="kj">${k}</span><h3>${h}</h3><p>${t}</p></div>`).join("")}</div></div>`:""}${(p.chapters||[]).map(([h,t,im,lb],i)=>`<section class="chap"><div class="chap-n">${String(i+1).padStart(2,"0")}${lb?` · ${lb}`:""}</div><div class="story"><h2>${h}</h2><div class="prose">${paras(t)}</div></div><div class="gal">${im.map(([src,cap])=>`<figure><div class="fx"><img src="${src}" alt="${cap}"${wh(src)} loading="lazy" decoding="async"></div><figcaption>${cap}</figcaption></figure>`).join("")}</div></section>`).join("")}${g?`<div class="gal">${g}</div>`:""}`;
+  if(p.id==="nikku"){document.getElementById("pd").innerHTML=`<a class="pd-back" href="#projekte">${UI.all}</a><div class="pd-head"><div><span class="eyebrow">${p.k}</span><h1>${p.t}</h1><div class="prose">${paras(p.long)}</div></div><dl class="facts">${p.facts.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join("")}</dl></div>`+nikkuLayout(p);}else{document.getElementById("pd").innerHTML=`<a class="pd-back" href="#projekte">${UI.all}</a><div class="pd-head"><div><span class="eyebrow">${p.k}</span><h1>${p.t}</h1><div class="prose">${paras(p.long)}</div></div><dl class="facts">${p.facts.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join("")}</dl></div>${(p.story||[]).map(([h,t])=>`<div class="story"><h2>${h}</h2><div class="prose">${paras(t)}</div></div>`).join("")}${p.values?`<div class="story"><h2>${UI.stands}</h2><div class="vals">${p.values.map(([k,h,t])=>`<div><span class="kj">${k}</span><h3>${h}</h3><p>${t}</p></div>`).join("")}</div></div>`:""}${(p.chapters||[]).map(([h,t,im,lb],i)=>`<section class="chap"><div class="chap-n">${String(i+1).padStart(2,"0")}${lb?` · ${lb}`:""}</div><div class="story"><h2>${h}</h2><div class="prose">${paras(t)}</div></div><div class="gal">${im.map(([src,cap])=>`<figure><div class="fx"><img src="${src}" alt="${cap}"${wh(src)} loading="lazy" decoding="async"></div><figcaption>${cap}</figcaption></figure>`).join("")}</div></section>`).join("")}${g?`<div class="gal">${g}</div>`:""}`;
   }
-  arm(document.getElementById("pd"));
+  if(still)document.querySelectorAll("#pd .fx").forEach(f=>f.classList.add("in"));else arm(document.getElementById("pd"));
 }
 
 const views=["projekte","ueber-mich","kontakt","impressum","datenschutz"];
@@ -529,12 +574,21 @@ const hero=document.querySelector(".hero-in"),starP=document.querySelector(".sta
 function par(){tick=false;if(!document.getElementById("v-home").classList.contains("on"))return;const y=scrollY,h=innerHeight;if(y>h)return;starP.style.transform=`translate3d(0,${y*.35}px,0)`;hero.style.transform=`translate3d(0,${y*.12}px,0)`;hero.style.opacity=Math.max(0,1-y/(h*.85))}
 if(!RM)addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(par)}},{passive:true});
 addEventListener("hashchange",()=>{route();if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.querySelectorAll("video").forEach(v=>{v.pause();v.controls=true})});route();
+document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>{
+  const l=b.dataset.lang;if(l===document.documentElement.lang)return;
+  const y=scrollY,u=new URL(location.href);
+  u.searchParams.set("lang",l);
+  history.replaceState(null,"",u);
+  setLang(l);
+  const pr=projects.find(p=>p.id===location.hash.slice(1));if(pr)detail(pr,true);
+  window.scrollTo({top:y,behavior:"instant"});
+}));
 burger.addEventListener("click",()=>{const o=nav.classList.toggle("open");burger.setAttribute("aria-expanded",o)});
 
 document.getElementById("copy").addEventListener("click",async()=>{
   const m=document.getElementById("copymsg");
-  try{await navigator.clipboard.writeText("contact.nikku.cv@gmail.com");m.textContent="Adresse kopiert."}
-  catch(e){m.textContent="Kopieren nicht möglich, bitte manuell markieren."}
+  try{await navigator.clipboard.writeText("contact.nikku.cv@gmail.com");m.textContent=UI.copied}
+  catch(e){m.textContent=UI.copyFail}
 });
 </script>
 </body>

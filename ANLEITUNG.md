@@ -8,7 +8,7 @@
 ## 2. Dateien hochladen
 1. Im neuen Repository auf **„uploading an existing file“** klicken.
 2. Die ZIP entpacken und den **Inhalt** des Ordners hineinziehen, nicht den Ordner selbst:
-   `index.html`, `favicon.svg`, `.nojekyll` und die Ordner `img` und `fonts`.
+   `index.html`, `en.js`, `favicon.svg`, `.nojekyll` und die Ordner `img`, `fonts` und `en`.
    (Ordner per Drag-and-drop funktionieren in Chrome und Edge.)
 3. Unten auf **Commit changes** klicken.
 
@@ -25,6 +25,8 @@
   und die orangen Hinweiskästen (`class="warn"`) und Platzhalter (`class="ph-inline"`) entfernen.
 
 ## Später etwas ändern
-- **Texte der Projekte:** in `index.html` unten im Abschnitt `const projects=[…]`.
+- **Texte der Projekte:** in `index.html` unten im Abschnitt `const projectsDE=[…]`.
+- **Englische Version:** alle englischen Texte stehen in `en.js`. Wer einen deutschen Text ändert, passt dort die Übersetzung an.
+  Direktlink zur englischen Seite: `https://DEINBENUTZERNAME.github.io/en/`
 - **Bilder:** neue Dateien in `img/` legen und den Dateinamen im Projekt eintragen.
 - Geänderte Dateien wieder über **Add file → Upload files** hochladen, die Seite aktualisiert sich automatisch.

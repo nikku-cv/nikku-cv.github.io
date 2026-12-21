@@ -14,17 +14,17 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://nikku-cv.github.io/">
 <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/inter-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/sora-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
-:root{--bg:#0B0B0B;--bg2:#141414;--line:#262626;--tx:#F4F4F2;--mut:#A3A3A0;--tq:#30BFBF;--teal:#3D9993;--or:#EE9F1E;--r:14px}
+:root{--bg:#0c0c0c;--bg2:#151616;--raised:#1d1f1f;--line:#2c3030;--line-strong:#5c6868;--tx:#f4f7f6;--mut:#9fadab;--tq:#2fbfbc;--teal:#3d9994;--or:#ee9f1c;--on:#0c0c0c;--r:6px;--r-sm:2px;--r-lg:12px;--display:Sora,Inter,"Zen Kaku Gothic New",sans-serif;--jp:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--tx);font:16px/1.6 Inter,system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column}
 h1,h2,h3,.disp{font-family:Inter,sans-serif;line-height:1.1;letter-spacing:-.02em}
 a{color:inherit}.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
-.btn{font-family:"Plus Jakarta Sans",sans-serif;display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--line);background:transparent;color:var(--tx);cursor:pointer;font-size:15px;transition:.2s}
+.btn{font-family:Inter,sans-serif;display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--line);background:transparent;color:var(--tx);cursor:pointer;font-size:15px;transition:.2s}
 .btn:hover{border-color:var(--tq);color:var(--tq)}.btn.pri{background:var(--tq);border-color:var(--tq);color:#06201F}.btn.pri:hover{background:#4fd6d6;color:#06201F}
-.eyebrow{font:500 13px/1.45 "Plus Jakarta Sans";letter-spacing:.18em;text-transform:uppercase;color:var(--tq);display:flex;align-items:center;gap:10px}
+.eyebrow{font:500 13px/1.45 Inter;letter-spacing:.18em;text-transform:uppercase;color:var(--tq);display:flex;align-items:center;gap:10px}
 .view{display:none;flex:1}.view.on{display:block}main{flex:1}
 .ph{background:repeating-linear-gradient(135deg,#121212 0 12px,#161616 12px 24px);border:1px dashed #333;border-radius:var(--r);display:grid;place-items:center;color:var(--mut);font-size:13px}
 .ph svg{width:34px;color:var(--teal);margin-bottom:6px}.ph div{text-align:center}
@@ -34,9 +34,10 @@ a{color:inherit}.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
 </head>
 <body>
 <style>
-@font-face{font-family:"Plus Jakarta Sans";src:url(fonts/plus-jakarta-sans-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:"Plus Jakarta Sans";src:url(fonts/plus-jakarta-sans-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
-@font-face{font-family:"Plus Jakarta Sans";src:url(fonts/plus-jakarta-sans-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Sora";src:url(fonts/sora-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Sora";src:url(fonts/sora-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Zen Kaku Gothic New";src:url(fonts/zen-kaku-gothic-new-subset-400.woff2) format("woff2");font-weight:400 500;font-display:swap}
+@font-face{font-family:"Zen Kaku Gothic New";src:url(fonts/zen-kaku-gothic-new-subset-700.woff2) format("woff2");font-weight:600 700;font-display:swap}
 @font-face{font-family:"Inter";src:url(fonts/inter-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"Inter";src:url(fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Inter";src:url(fonts/inter-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
@@ -51,7 +52,7 @@ a{color:inherit}.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
       <path d="M124.17,1398.87H0v-339.94c0-38.17,10.18-71.57,30.54-100.19,20.36-28.63,48.8-50.91,85.31-66.84,36.52-15.93,79.05-23.9,127.61-23.9s91.38,7.96,127.89,23.9c36.52,15.93,64.91,38.21,85.17,66.84,20.27,28.63,30.4,62.02,30.4,100.19v339.94h-124.17v-330.48c0-19.94-4.92-37.66-14.77-53.16-9.84-15.51-23.75-27.69-41.72-36.55-17.97-8.86-38.9-13.29-62.8-13.29s-45.07,4.43-62.94,13.29c-17.87,8.86-31.73,21.04-41.58,36.55-9.84,15.5-14.77,33.23-14.77,53.16v330.48Z"/>
       <path d="M2378.12,868h124.17v339.94c0,38.17-10.18,71.57-30.54,100.19-20.36,28.63-48.8,50.91-85.31,66.84-36.52,15.93-79.05,23.9-127.61,23.9s-91.38-7.96-127.89-23.9c-36.52-15.93-64.91-38.21-85.17-66.84-20.27-28.63-30.4-62.020-30.4-100.19v-339.94h124.17v330.48c0,19.94,4.92,37.66,14.77,53.16,9.84,15.51,23.75,27.69,41.72,36.55,17.970,8.86,38.9,13.29,62.8,13.29s45.07-4.43,62.94-13.29c17.87-8.86,31.73-21.04,41.58-36.55,9.84-15.5,14.77-33.23,14.77-53.16v-330.48Z"/>
       <rect x="552.28" y="1074.7" width="124.22" height="324.17"/>
-      <rect x="552.28" y="868" width="124.22" height="121.22" fill="#EE9F1E"/>
+      <rect x="552.28" y="868" width="124.22" height="121.22" fill="#EE9F1C"/>
       <rect y="868" width="124.22" height="530.87"/>
     </symbol>
     <symbol id="star" viewBox="0 0 74 100"><path fill="currentColor" d="M37 0C42 25 55 40 74 50C55 60 42 75 37 100C32 75 19 60 0 50C19 40 32 25 37 0Z"/></symbol>
@@ -65,7 +66,7 @@ a{color:inherit}.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
 .hd{position:sticky;top:0;z-index:20;background:rgba(11,11,11,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .hd .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
 .brand{display:flex;color:var(--tx)}.brand svg{height:22px;width:104px;fill:currentColor}
-.nav{display:flex;gap:6px;align-items:center}.nav a{font-family:"Plus Jakarta Sans",sans-serif;text-decoration:none;padding:8px 14px;border-radius:999px;color:var(--mut);font-weight:500;font-size:15px}
+.nav{display:flex;gap:6px;align-items:center}.nav a{font-family:Inter,sans-serif;text-decoration:none;padding:8px 14px;border-radius:999px;color:var(--mut);font-weight:500;font-size:15px}
 .nav a:hover{color:var(--tx)}.nav a.cur{color:var(--tx);background:#1a1a1a}
 .burger{display:none;background:none;border:1px solid var(--line);color:var(--tx);border-radius:10px;width:42px;height:42px;cursor:pointer;font-size:18px}
 @media (max-width:760px){.burger{display:block}.nav{position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 20px 20px;display:none}.nav.open{display:flex}.nav a{padding:12px}}
@@ -97,7 +98,7 @@ a{color:inherit}.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
 .sec h2{font-size:clamp(28px,4vw,44px);margin:14px 0 36px;max-width:22ch}
 .svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
 .svc article{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);padding:28px}
-.svc .num{font:700 14px "Plus Jakarta Sans";color:var(--or);margin-bottom:18px;display:block}
+.svc .num{font:700 14px Inter;color:var(--or);margin-bottom:18px;display:block}
 .svc h3{font-size:22px;margin-bottom:10px}.svc p{color:var(--mut);font-size:15px}
 .cta{background:linear-gradient(135deg,var(--teal),#1f5d59);border-radius:22px;padding:clamp(32px,5vw,56px);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
 .cta h2{margin:0;font-size:clamp(26px,3.6vw,38px);max-width:20ch}.cta .btn.pri{background:var(--tx);border-color:var(--tx)}
@@ -143,11 +144,11 @@ a{color:inherit}.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
 .card:hover{border-color:var(--teal);transform:translateY(-3px)}
 .card{text-decoration:none;color:inherit}.card .cv{aspect-ratio:4/3;width:100%;height:auto;object-fit:cover;display:block;border-bottom:1px solid var(--line);background:#151515}
 .card .cv.lg{display:grid;place-items:center;background:radial-gradient(circle at 70% 40%,rgba(61,153,147,.35),#0B0B0B 70%)}.card .cv.lg svg{width:55%;height:auto;fill:var(--tx)}
-.more{font-family:"Plus Jakarta Sans",sans-serif;color:var(--tq);font-weight:600;font-size:14px}
+.more{font-family:Inter,sans-serif;color:var(--tq);font-weight:600;font-size:14px}
 .card .bd{padding:24px;display:flex;flex-direction:column;gap:10px;flex:1}
 .card h3{font-size:24px}.card p{color:var(--mut);font-size:15px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}.tags span{font-family:"Plus Jakarta Sans",sans-serif;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:#cfcfcc}
-.kind{font:500 12px/1.45 "Plus Jakarta Sans";letter-spacing:.14em;text-transform:uppercase;color:var(--or)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}.tags span{font-family:Inter,sans-serif;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:#cfcfcc}
+.kind{font:500 12px/1.45 Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--or)}
 </style>
 <section class="view" id="v-projekte">
   <div class="wrap pagehead">
@@ -162,11 +163,11 @@ a{color:inherit}.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
 
 <!-- PROJEKT-DETAIL -->
 <style>
-.pd-back{font-family:"Plus Jakarta Sans",sans-serif;display:inline-block;margin:40px 0 0;color:var(--mut);text-decoration:none;font-size:15px}.pd-back:hover{color:var(--tq)}
+.pd-back{font-family:Inter,sans-serif;display:inline-block;margin:40px 0 0;color:var(--mut);text-decoration:none;font-size:15px}.pd-back:hover{color:var(--tq)}
 .pd-head{padding:28px 0 48px;display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:start}
 
 .facts{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
-.facts dt{font:500 12px "Plus Jakarta Sans";letter-spacing:.14em;text-transform:uppercase;color:var(--or);margin-top:14px}.facts dt:first-child{margin-top:0}
+.facts dt{font:500 12px Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--or);margin-top:14px}.facts dt:first-child{margin-top:0}
 .facts dd{color:#d6d6d3;font-size:15px;margin-top:4px}
 
 .vals{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px}.vals div{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:22px}.vals .kj{font-size:34px;color:var(--tq);display:block;margin-bottom:10px;line-height:1}.vals h3{font-size:18px;margin-bottom:6px}.vals p{font-size:15px;color:var(--mut)}
@@ -175,11 +176,11 @@ a{color:inherit}.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
 .gal figure{margin:0}.gal img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line)}
 .gal video.anim{width:100%;display:block;border-radius:16px;border:1px solid var(--line);background:#000}
 .gal .fx{overflow:hidden;border-radius:16px;border:1px solid var(--line)}.gal .fx img{border:0;border-radius:0}.gal .fx.tall{max-width:720px;margin:0 auto}
-.chap{position:relative;padding-top:8px}.chap-n{font:600 13px "Plus Jakarta Sans";color:var(--or);letter-spacing:.14em;margin-bottom:10px}.chap .gal{padding-bottom:64px}
+.chap{position:relative;padding-top:8px}.chap-n{font:600 13px Inter;color:var(--or);letter-spacing:.14em;margin-bottom:10px}.chap .gal{padding-bottom:64px}
 .tl{color:var(--tq);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
-.gal figcaption{font-family:"Plus Jakarta Sans",sans-serif;color:var(--mut);font-size:14px;margin-top:10px;text-align:center}
+.gal figcaption{font-family:Inter,sans-serif;color:var(--mut);font-size:14px;margin-top:10px;text-align:center}
 .pd-logo{border-radius:16px;border:1px solid var(--line);aspect-ratio:16/9;display:grid;place-items:center;background:radial-gradient(circle at 70% 40%,rgba(61,153,147,.35),#0B0B0B 70%)}.pd-logo svg{width:50%;height:auto;fill:var(--tx)}
-.sw{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.sw div{border-radius:14px;aspect-ratio:1.4;display:flex;align-items:flex-end;padding:12px;font:600 13px "Plus Jakarta Sans"}
+.sw{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.sw div{border-radius:14px;aspect-ratio:1.4;display:flex;align-items:flex-end;padding:12px;font:600 13px Inter}
 @media (max-width:760px){.pd-head{grid-template-columns:1fr}.sw{grid-template-columns:repeat(2,1fr)}}
 </style>
 <section class="view" id="v-projekt"><div class="wrap" id="pd"></div></section>
@@ -193,7 +194,7 @@ a{color:inherit}.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
 #v-ueber-mich .pagehead{position:relative}#v-ueber-mich .pagehead::after{content:"こんにちは";position:absolute;right:0;top:40px;writing-mode:vertical-rl;white-space:nowrap;font-size:clamp(40px,7vw,96px);font-weight:700;color:var(--tx);opacity:.05;pointer-events:none;letter-spacing:.1em}
 .yoro{margin-top:32px;padding:22px 24px;border-left:3px solid var(--or);background:var(--bg2);border-radius:0 14px 14px 0}.yoro>span{display:block;font-size:22px;font-weight:700;color:var(--tq);margin-bottom:8px}.yoro p{color:#d6d6d3;font-size:15px;line-height:1.65}.yoro em{font-style:normal;font-weight:600;color:var(--tx)}
 @media (max-width:760px){#v-ueber-mich .pagehead::after{display:none}}
-.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.skills span{font-family:"Plus Jakarta Sans",sans-serif;padding:8px 14px;border-radius:999px;background:#151515;border:1px solid var(--line);font-size:14px}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.skills span{font-family:Inter,sans-serif;padding:8px 14px;border-radius:999px;background:#151515;border:1px solid var(--line);font-size:14px}
 @media (max-width:760px){.about{grid-template-columns:1fr}}
 </style>
 <section class="view" id="v-ueber-mich">
@@ -320,8 +321,8 @@ E-Mail: contact.nikku.cv@gmail.com</p>
 .ft{border-top:1px solid var(--line);padding:40px 0;margin-top:auto}
 .ft .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
 .ft svg.lg{height:18px;width:85px;fill:var(--tx);display:block;margin-bottom:8px}.ft-soc{display:flex;gap:10px}.ft-legal{display:flex;gap:20px}
-.ft nav a{font-family:"Plus Jakarta Sans",sans-serif;color:var(--mut);text-decoration:none;font-size:14px}.ft nav a:hover{color:var(--tq)}
-.ft small{font-family:"Plus Jakarta Sans",sans-serif;color:#6f6f6c;font-size:13px}
+.ft nav a{font-family:Inter,sans-serif;color:var(--mut);text-decoration:none;font-size:14px}.ft nav a:hover{color:var(--tq)}
+.ft small{font-family:Inter,sans-serif;color:#6f6f6c;font-size:13px}
 </style>
 <footer class="ft">
   <div class="wrap">
@@ -388,17 +389,51 @@ h1,h2,h3{hyphens:manual}
 
 <style>
 /* NIKKU-Projekt: Layout */
-.nk-film{margin:0 0 72px}.nk-film .fx{overflow:hidden;border-radius:18px;border:1px solid var(--line)}.nk-film video{width:100%;display:block;background:#000}.nk-film figcaption{font-family:"Plus Jakarta Sans",sans-serif;color:var(--mut);font-size:14px;margin-top:10px;text-align:center}
+.nk-film{margin:0 0 72px}.nk-film .fx{overflow:hidden;border-radius:18px;border:1px solid var(--line)}.nk-film video{width:100%;display:block;background:#000}.nk-film figcaption{font-family:Inter,sans-serif;color:var(--mut);font-size:14px;margin-top:10px;text-align:center}
 .nk-row{display:grid;gap:48px;margin-bottom:72px}
 .nk-a{grid-template-columns:1fr 1fr;align-items:center}.nk-a .story{padding:0}
 .nk-vis{border-radius:18px;border:1px solid var(--line);background:radial-gradient(circle at 54% 50%,rgba(48,191,191,.22),#0B0B0B 62%);aspect-ratio:4/3;display:grid;place-items:center;padding:12%}.nk-vis img{width:100%;height:auto;display:block}
 .nk-b{grid-template-columns:1fr 1fr;gap:24px}
 .nk-card{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:32px;position:relative;overflow:hidden}.nk-card .prose{max-width:none}
 .nk-kj{position:absolute;right:24px;bottom:-10px;font-size:180px;line-height:1;color:var(--tq);opacity:.1;pointer-events:none}.nk-card h2,.nk-card .prose{position:relative}
-.nk-sw{margin:24px 0 0}.nk-sw .sw div{aspect-ratio:1.2;font-size:12px}.nk-sw figcaption{font-family:"Plus Jakarta Sans",sans-serif;color:var(--mut);font-size:14px;margin-top:10px}
+.nk-sw{margin:24px 0 0}.nk-sw .sw div{aspect-ratio:1.2;font-size:12px}.nk-sw figcaption{font-family:Inter,sans-serif;color:var(--mut);font-size:14px;margin-top:10px}
 .nk-vals{max-width:none;padding-bottom:90px}
 @media (max-width:860px){.nk-a,.nk-b{grid-template-columns:1fr;gap:24px}.nk-row{margin-bottom:48px}.nk-card{padding:24px}.nk-film{margin-bottom:48px}}
 </style>
+<style>
+/* NIKKU Design-System */
+body{font-family:Inter,"Zen Kaku Gothic New",system-ui,sans-serif}
+h1,h2,h3,h4,.disp{font-family:var(--display);letter-spacing:-.02em}
+h1{font-weight:700;letter-spacing:-.03em}h2,h3,h4{font-weight:600}
+[lang=ja],.kj,.nk-kj,#v-ueber-mich .pagehead::after{font-family:var(--jp)}
+.hero h1{font-size:clamp(36px,6vw,64px);line-height:1.06}
+.pagehead h1,.pd-head h1{font-size:clamp(34px,4.6vw,48px);line-height:1.08}
+.sec h2,.story h2{font-size:clamp(26px,3vw,36px);line-height:1.17}
+.card h3,.svc h3{font-size:22px;line-height:1.36}
+.eyebrow,.kind,.facts dt,.chap-n,.svc .num{font-family:Inter,sans-serif;font-size:12px;font-weight:600;line-height:1.35;letter-spacing:.14em}
+.btn{border-radius:var(--r-sm);border-color:var(--line-strong);font-size:16px;font-weight:600}
+.btn.pri{color:var(--on)}.btn.pri:hover{background:var(--teal);border-color:var(--teal);color:var(--on)}
+.nav a,.burger,.tags span,.skills span,.si{border-radius:var(--r-sm)}
+.burger{border-color:var(--line-strong)}
+.nav a.cur{background:var(--raised)}
+.hd{background:rgba(12,12,12,.88)}
+.brand{color:var(--tq)}.ft svg.lg{fill:var(--tq)}
+.svc article,.card,.facts,.vals div,.box,.nk-card,.sw div{border-radius:var(--r)}
+.gal img,.gal video.anim,.gal .fx,.nk-film .fx,.nk-vis,.pd-logo,.about-logo{border-radius:var(--r-lg)}
+.yoro{border-radius:0 var(--r) var(--r) 0}
+.card .cv.lg,.pd-logo,.about-logo,.nk-vis{background:var(--bg2)}
+.card .cv.lg svg,.pd-logo svg,.about-logo svg{fill:var(--tq)}
+.card .cv{background:var(--bg2)}.skills span{background:var(--bg2)}
+.tags span{color:var(--mut)}
+.prose p,.legal p,.legal li,.facts dd,.yoro p{color:var(--tx)}
+.ft small{color:var(--mut)}
+.cta{background:var(--teal);border-radius:var(--r);color:var(--on)}
+.cta h2{color:var(--on)}.cta .btn.pri{background:var(--on);border-color:var(--on);color:var(--tx)}.cta .btn.pri:hover{background:#1d1f1f;border-color:#1d1f1f;color:var(--tx)}
+:focus-visible{outline:2px solid var(--tq);outline-offset:2px}
+.cta :focus-visible{outline-color:var(--on)}
+@media (max-width:760px){.cta{border-radius:var(--r)}.gal img{border-radius:var(--r-lg)}}
+</style>
+
 
 <script>
 const projects=[
@@ -437,7 +472,7 @@ const projects=[
   {id:"nikku",t:"NIKKU",k:"Persönliche Marke",logo:1,
    d:"Mein Name auf Japanisch. Zwischen den beiden gespiegelten K entsteht ein Stern, ohne dass er eingezeichnet ist.",
    long:"NIKKU ist mein eigener Name, nur auf Japanisch. Nick wird in Katakana <span style=\"white-space:nowrap\">ニック</span> geschrieben und „Nikku“ ausgesprochen, weil ein Wort im Japanischen nicht auf einen harten Konsonanten enden kann. Aus dem kurzen „k“ wird deshalb ein „ku“.|Unter diesem Namen zeige ich meine Arbeiten. Er verbindet die zwei Seiten, die mich ausmachen: meinen ganz normalen Vornamen und die japanische Gestaltung, die mich seit Jahren begleitet.",
-   facts:[["Name","Nick → ニック (Nikku)"],["Logo","Wortmarke mit verstecktem Stern"],["Farben","Türkis auf Schwarz, Orange als Akzent"],["Schriften","Inter für Text, Plus Jakarta Sans für Details"]],
+   facts:[["Name","Nick → ニック (Nikku)"],["Logo","Wortmarke mit verstecktem Stern"],["Farben","Türkis auf Schwarz, Orange als Akzent"],["Schriften","Sora für Überschriften, Inter für Text"]],
    story:[
     ["So ist das Logo aufgebaut","Das Logo besteht nur aus geometrischen Formen. Alle Striche haben dieselbe Stärke, und das n und das u sind exakt dieselbe Form, nur um 180 Grad gedreht. Dadurch wirkt das Wort ruhig und ausgeglichen.|In der Mitte stehen die beiden K gespiegelt gegenüber und berühren sich mit ihren Bögen. Im Raum dazwischen entsteht ein vierzackiger Stern. Ich habe ihn nicht eingezeichnet, er ergibt sich allein aus den Buchstaben. Die meisten entdecken ihn erst beim zweiten Hinsehen, und genau das war die Idee."],
     ["Warum ein Stern","Auf Japanisch heißt Stern 星 (Hoshi). Bevor es Karten und GPS gab, haben sich Reisende an den Sternen orientiert. Für mich steht der Stern deshalb für ein klares Ziel. Ich weiß, wo ich beruflich hinwill, auch wenn noch nicht jeder Schritt dorthin feststeht."],
@@ -463,7 +498,7 @@ function arm(root){
   root.querySelectorAll(".fx").forEach(f=>io.observe(f));
 }
 function nikkuLayout(p){
-  const st=p.story, sw=`<div class="sw"><div style="background:#30BFBF;color:#06201F">#30BFBF</div><div style="background:#3D9993">#3D9993</div><div style="background:#EE9F1E;color:#3a2400">#EE9F1E</div><div style="background:#000;border:1px solid #333">#000000</div></div>`;
+  const st=p.story, sw=`<div class="sw"><div style="background:#2FBFBC;color:#0C0C0C">#2FBFBC</div><div style="background:#3D9994;color:#0C0C0C">#3D9994</div><div style="background:#EE9F1C;color:#0C0C0C">#EE9F1C</div><div style="background:#0C0C0C;border:1px solid #2C3030">#0C0C0C</div></div>`;
   const blk=([h,t])=>`<h2>${h}</h2><div class="prose">${paras(t)}</div>`;
   return `<section class="nk-row nk-a"><div class="story">${blk(st[0])}</div><div class="nk-vis" role="img" aria-label="NIKKU-Logo mit hervorgehobenem Stern zwischen den beiden K"><img src="img/nikku-stern.webp" alt=""${wh("img/nikku-stern.webp")} loading="lazy" decoding="async"></div></section>
   <section class="nk-row nk-b"><div class="story nk-card"><span class="nk-kj" lang="ja">星</span>${blk(st[1])}</div><div class="story nk-card">${blk(st[2])}<figure class="nk-sw">${sw}<figcaption>Farbpalette</figcaption></figure></div></section>
@@ -471,7 +506,7 @@ function nikkuLayout(p){
   <div class="story nk-vals"><h2>Wofür die Marke steht</h2><div class="vals">${p.values.map(([k,h,t])=>`<div><span class="kj">${k}</span><h3>${h}</h3><p>${t}</p></div>`).join("")}</div></div>`;
 }
 function detail(p){
-  const g=p.logo?`<figure><video class="anim" src="img/nikku-logo-animation.mp4" autoplay muted loop playsinline aria-label="Logo-Animation NIKKU in Türkis, Schwarz und Weiß"></video><figcaption>Logo-Animation mit den Farbvarianten</figcaption></figure><figure><div class="sw"><div style="background:#30BFBF;color:#06201F">#30BFBF</div><div style="background:#3D9993">#3D9993</div><div style="background:#EE9F1E;color:#3a2400">#EE9F1E</div><div style="background:#000;border:1px solid #333">#000000</div></div><figcaption>Farbpalette</figcaption></figure>`
+  const g=p.logo?`<figure><video class="anim" src="img/nikku-logo-animation.mp4" autoplay muted loop playsinline aria-label="Logo-Animation NIKKU in Türkis, Schwarz und Weiß"></video><figcaption>Logo-Animation mit den Farbvarianten</figcaption></figure><figure><div class="sw"><div style="background:#2FBFBC;color:#0C0C0C">#2FBFBC</div><div style="background:#3D9994;color:#0C0C0C">#3D9994</div><div style="background:#EE9F1C;color:#0C0C0C">#EE9F1C</div><div style="background:#0C0C0C;border:1px solid #2C3030">#0C0C0C</div></div><figcaption>Farbpalette</figcaption></figure>`
    :p.gal.map(([src,cap,cl])=>`<figure><div class="fx${cl?" "+cl:""}"><img src="${src}" alt="${cap}"${wh(src)} loading="lazy" decoding="async"></div><figcaption>${cap}</figcaption></figure>`).join("");
   if(p.id==="nikku"){document.getElementById("pd").innerHTML=`<a class="pd-back" href="#projekte">← Alle Projekte</a><div class="pd-head"><div><span class="eyebrow">${p.k}</span><h1>${p.t}</h1><div class="prose">${paras(p.long)}</div></div><dl class="facts">${p.facts.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join("")}</dl></div>`+nikkuLayout(p);}else{document.getElementById("pd").innerHTML=`<a class="pd-back" href="#projekte">← Alle Projekte</a><div class="pd-head"><div><span class="eyebrow">${p.k}</span><h1>${p.t}</h1><div class="prose">${paras(p.long)}</div></div><dl class="facts">${p.facts.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join("")}</dl></div>${(p.story||[]).map(([h,t])=>`<div class="story"><h2>${h}</h2><div class="prose">${paras(t)}</div></div>`).join("")}${p.values?`<div class="story"><h2>Wofür die Marke steht</h2><div class="vals">${p.values.map(([k,h,t])=>`<div><span class="kj">${k}</span><h3>${h}</h3><p>${t}</p></div>`).join("")}</div></div>`:""}${(p.chapters||[]).map(([h,t,im,lb],i)=>`<section class="chap"><div class="chap-n">${String(i+1).padStart(2,"0")}${lb?` · ${lb}`:""}</div><div class="story"><h2>${h}</h2><div class="prose">${paras(t)}</div></div><div class="gal">${im.map(([src,cap])=>`<figure><div class="fx"><img src="${src}" alt="${cap}"${wh(src)} loading="lazy" decoding="async"></div><figcaption>${cap}</figcaption></figure>`).join("")}</div></section>`).join("")}${g?`<div class="gal">${g}</div>`:""}`;
   }
